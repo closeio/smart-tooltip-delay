@@ -2,7 +2,7 @@
   "name": "@closeio/smart-tooltip-delay",
   "version": "1.0.0",
   "description": "Smart tooltip delay experience in a breeze",
-  "author": "Lukáš Mladý <lukas@close.com>",
+  "author": "Close Team <engineering@close.com>",
   "license": "MIT",
   "repository": "closeio/smart-tooltip-delay",
   "main": "dist/index.js",
